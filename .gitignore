@@ -1,0 +1,35 @@
+.DS_Store
+DerivedData/
+build/
+
+# Xcode
+*.xccheckout
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.xcuserdatad/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+fastlane/readme.md
+
+# Logs
+*.log
+
